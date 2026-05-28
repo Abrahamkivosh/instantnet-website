@@ -1,3 +1,4 @@
+//src/App.tsx
 import React, { useEffect } from "react";
 import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom";
 import Navbar from "./components/Navbar";
@@ -22,13 +23,13 @@ export default function App() {
   return (
     <Router>
       <ScrollToTop />
-      <div className="flex flex-col min-h-screen bg-[#F2F2F2] font-sans text-[#1E293B] antialiased selection:bg-[#E3702D]/30 selection:text-white">
+      <div className="flex flex-col min-h-screen bg-light font-sans text-brand-dark antialiased selection:bg-brand-orange/30 selection:text-white">
         
         {/* Persistent Desktop/Mobile Shell Navbar */}
         <Navbar />
 
         {/* Principal Dynamic Route Gateway */}
-        <main className="flex-grow">
+        <main className="grow">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/packages" element={<Packages />} />

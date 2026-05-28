@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X, PhoneCall } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
-import Logo from "./Logo";
+import NavbarLogo from "./NavbarLogo";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -48,7 +48,7 @@ export default function Navbar() {
           {/* Logo Brand */}
           <Link to="/" className="flex items-center focus:outline-none focus:ring-2 focus:ring-[#E3702D]/50 rounded-lg p-1">
             {/* Show white contrast text overlay logo */}
-            <Logo />
+            <NavbarLogo />
           </Link>
 
           {/* Desktop Navigation Links */}
