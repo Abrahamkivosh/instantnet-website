@@ -13,6 +13,8 @@ import {
 } from "lucide-react";
 import { packagesData } from "../data";
 import PackageCard from "../components/PackageCard";
+import { Helmet } from "react-helmet-async";
+
 
 type PlanTypeFilter = "all" | "home" | "family" | "gaming" | "business";
 
@@ -53,9 +55,11 @@ export default function Packages() {
   });
 
   return (
-    <div className="relative pt-24 pb-20 overflow-hidden min-h-screen bg-[#F2F2F2] text-[#1E293B] grid-pattern">
-      <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-[#174A8B]/5 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-1/4 left-1/4 w-96 h-96 bg-[#E3702D]/5 rounded-full blur-3xl pointer-events-none" />
+      <React.Fragment>
+              <Helmet></Helmet>
+    <div className="relative pt-24 pb-20 overflow-hidden min-h-screen bg-brand-light text-brand-dark grid-pattern">
+      <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-brand-blue/5 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-1/4 left-1/4 w-96 h-96 bg-brand-orange/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
@@ -64,19 +68,19 @@ export default function Packages() {
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
-            className="inline-flex items-center gap-1 px-3.5 py-1.5 bg-white border border-zinc-200 rounded-full text-[10px] font-mono font-black tracking-widest text-[#E3702D] uppercase mb-4 shadow-sm"
+            className="inline-flex items-center gap-1 px-3.5 py-1.5 bg-white border border-zinc-200 rounded-full text-[10px] font-mono font-black tracking-widest text-brand-orange uppercase mb-4 shadow-sm"
           >
-            <Sparkles className="w-3.5 h-3.5 text-[#E3702D] animate-pulse" />
+            <Sparkles className="w-3.5 h-3.5 text-brand-orange animate-pulse" />
             <span>Truly Symmetrical Fiber Connections / Unlimited Usage</span>
           </motion.div>
           
           <motion.h1
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-4xl sm:text-5xl font-black tracking-tight text-[#174A8B] leading-none font-sans"
+            className="text-4xl sm:text-5xl font-black tracking-tight text-brand-blue leading-none font-sans"
           >
             High-Performance <br />
-            <span className="bg-gradient-to-r from-[#174A8B] to-[#E3702D] bg-clip-text text-transparent">
+            <span className="bg-linear-to-r from-brand-blue to-brand-orange bg-clip-text text-transparent">
               Internet Packages
             </span>
           </motion.h1>
@@ -105,8 +109,8 @@ export default function Packages() {
               onClick={() => setFilter(tab.id)}
               className={`px-5 py-2.5 rounded-full text-xs font-black tracking-widest uppercase transition-all font-sans cursor-pointer ${
                 filter === tab.id
-                  ? "bg-[#E3702D] text-white shadow-md hover:bg-[#E3702D]/90"
-                  : "bg-white text-zinc-650 hover:text-[#174A8B] border border-zinc-200/80 shadow-sm"
+                  ? "bg-brand-orange text-white shadow-md hover:bg-brand-orange/90"
+                  : "bg-white text-zinc-650 hover:text-brand-blue border border-zinc-200/80 shadow-sm"
               }`}
             >
               {tab.label}
@@ -140,18 +144,18 @@ export default function Packages() {
           className="p-8 rounded-3xl bg-white border border-zinc-200 shadow-xl max-w-4xl mx-auto relative mb-20 overflow-hidden"
         >
           {/* Ambient overlay */}
-          <div className="absolute top-0 right-0 w-80 h-80 bg-[#174A8B]/5 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute top-0 right-0 w-80 h-80 bg-brand-blue/5 rounded-full blur-3xl pointer-events-none" />
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
             
             {/* Left selector fields */}
             <div className="lg:col-span-12 xl:col-span-7 space-y-6">
               <div className="flex items-center gap-3">
-                <div className="p-2 bg-[#174A8B]/10 border border-[#174A8B]/20 text-[#174A8B] rounded-xl shrink-0">
-                  <HelpCircle className="w-5 h-5 text-[#174A8B]" />
+                <div className="p-2 bg-brand-blue/10 border border-brand-blue/20 text-brand-blue rounded-xl shrink-0">
+                  <HelpCircle className="w-5 h-5 text-brand-blue" />
                 </div>
                 <div>
-                  <h3 className="text-[#174A8B] text-lg font-black font-sans leading-none">Confused on what plan corresponds?</h3>
+                  <h3 className="text-brand-blue text-lg font-black font-sans leading-none">Confused on what plan corresponds?</h3>
                   <p className="text-zinc-500 text-[10px] uppercase font-mono tracking-wider font-bold mt-1">Automatic Bandwidth Assessor</p>
                 </div>
               </div>
@@ -160,7 +164,7 @@ export default function Packages() {
               <div className="space-y-3">
                 <div className="flex justify-between text-xs text-zinc-650 font-mono font-bold">
                   <span>Estimated concurrency (Connected Users/Devices):</span>
-                  <span className="text-[#E3702D] font-sans text-sm font-black">{deviceCount} {deviceCount === 1 ? 'Device' : 'Devices'}</span>
+                  <span className="text-brand-orange font-sans text-sm font-black">{deviceCount} {deviceCount === 1 ? 'Device' : 'Devices'}</span>
                 </div>
                 <input
                   type="range"
@@ -195,11 +199,11 @@ export default function Packages() {
                         onClick={() => setPrimaryActivity(act.id)}
                         className={`p-3 rounded-xl border text-left transition-all cursor-pointer flex items-center gap-3 ${
                           primaryActivity === act.id
-                            ? "bg-[#174A8B]/5 border-[#174A8B] text-[#174A8B]"
-                            : "bg-zinc-50 border-zinc-200 text-zinc-600 hover:text-[#174A8B] hover:bg-zinc-100"
+                            ? "bg-brand-blue/5 border-brand-blue text-brand-blue"
+                            : "bg-zinc-50 border-zinc-200 text-zinc-600 hover:text-brand-blue hover:bg-zinc-100"
                         }`}
                       >
-                        <div className={`p-1.5 rounded-lg ${primaryActivity === act.id ? 'bg-[#174A8B] text-white' : 'bg-zinc-200 text-zinc-500'}`}>
+                        <div className={`p-1.5 rounded-lg ${primaryActivity === act.id ? 'bg-brand-blue text-white' : 'bg-zinc-200 text-zinc-500'}`}>
                           <IconComp className="w-3.5 h-3.5 shrink-0" />
                         </div>
                         <span className="text-xs font-black leading-none">{act.label}</span>
@@ -211,7 +215,7 @@ export default function Packages() {
 
               <button
                 onClick={handleCalculateSpeed}
-                className="w-full py-3.5 text-xs uppercase tracking-widest font-black text-white bg-[#E3702D] hover:bg-[#E3702D]/90 rounded-xl transition-all shadow-md cursor-pointer font-sans"
+                className="w-full py-3.5 text-xs uppercase tracking-widest font-black text-white bg-brand-orange hover:bg-brand-orange/90 rounded-xl transition-all shadow-md cursor-pointer font-sans"
               >
                 Perform Calculations
               </button>
@@ -226,10 +230,10 @@ export default function Packages() {
                     Ideal Assessment Verified
                   </span>
                   <div>
-                    <span className="text-6.5xl font-black text-[#174A8B] tracking-tighter font-sans leading-none block">
+                    <span className="text-6.5xl font-black text-brand-blue tracking-tighter font-sans leading-none block">
                       {recommendedPlan}
                     </span>
-                    <span className="text-xs font-black text-[#E3702D] uppercase font-mono tracking-widest block mt-1.5">
+                    <span className="text-xs font-black text-brand-orange uppercase font-mono tracking-widest block mt-1.5">
                       MBPS SYMMETRICAL
                     </span>
                   </div>
@@ -246,7 +250,7 @@ export default function Packages() {
 
                   <a
                     href={`/contact?plan=${recommendedPlan}mbps`}
-                    className="w-full inline-flex items-center justify-center py-2.5 px-5 text-sm font-black uppercase tracking-widest bg-[#E3702D] text-white hover:bg-[#E3702D]/95 rounded-xl shadow-md transition-all cursor-pointer font-sans"
+                    className="w-full inline-flex items-center justify-center py-2.5 px-5 text-sm font-black uppercase tracking-widest bg-brand-orange text-white hover:bg-brand-orange/95 rounded-xl shadow-md transition-all cursor-pointer font-sans"
                   >
                     Lock in {recommendedPlan} Mbps
                   </a>
@@ -268,7 +272,7 @@ export default function Packages() {
         </motion.div>
 
         {/* 5. GENERAL SERVICE AGREEMENT / CALL ACTION */}
-        <div className="rounded-3xl bg-gradient-to-br from-[#174A8B] to-[#0e2d56] text-white overflow-hidden shadow-xl max-w-4xl mx-auto p-8 sm:p-10 flex flex-col sm:flex-row items-center justify-between gap-6 border-b-4 border-[#E3702D]">
+        <div className="rounded-3xl bg-linear-to-br from-brand-blue to-[#0e2d56] text-white overflow-hidden shadow-xl max-w-4xl mx-auto p-8 sm:p-10 flex flex-col sm:flex-row items-center justify-between gap-6 border-b-4 border-brand-orange">
           <div className="space-y-1 text-center sm:text-left">
             <h4 className="text-white text-lg font-black font-sans leading-none">Need Corporate Dedicated Fiber?</h4>
             <p className="text-zinc-300 text-xs leading-relaxed max-w-md mt-2">
@@ -277,14 +281,15 @@ export default function Packages() {
           </div>
           <a
             href="tel:0757866131"
-            className="inline-flex items-center gap-2 px-6 py-3.5 text-xs font-black uppercase tracking-widest text-[#E3702D] bg-white rounded-xl hover:bg-zinc-50 transition-all cursor-pointer shadow-md"
+            className="inline-flex items-center gap-2 px-6 py-3.5 text-xs font-black uppercase tracking-widest text-brand-orange bg-white rounded-xl hover:bg-zinc-50 transition-all cursor-pointer shadow-md"
           >
-            <PhoneCall className="w-4 h-4 text-[#E3702D] animate-bounce" />
+            <PhoneCall className="w-4 h-4 text-brand-orange animate-bounce" />
             <span>0757-866-131</span>
           </a>
         </div>
 
       </div>
     </div>
+      </React.Fragment>
   );
 }
