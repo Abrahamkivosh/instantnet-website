@@ -11,7 +11,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="relative bg-[#0e2d56] text-white border-t border-brand-orange/30 pt-16 pb-8 overflow-hidden">
+    <footer className="relative bg-brand-blue-dark text-white border-t border-brand-orange/30 pt-16 pb-8 overflow-hidden">
       {/* Subtle modern brand spot light overlays */}
       <div className="absolute top-0 right-0 w-[400px] h-[400px] bg-brand-orange/5 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-80 h-80 bg-brand-blue/10 rounded-full blur-3xl pointer-events-none" />
@@ -62,6 +62,15 @@ export default function Footer() {
                   <ArrowUpRight className="w-3 h-3 text-brand-orange/40 group-hover:text-brand-orange group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                   Inquiries & Contact
                 </Link>
+              </li>
+              {/* admins login */}
+              <li>
+
+             
+                <a href="http://app.instantnet.co.ke/login" target="_blank" rel="noopener noreferrer" className="text-zinc-300 hover:text-brand-orange text-sm transition-colors flex items-center gap-1 group">
+                  <ArrowUpRight className="w-3 h-3 text-brand-orange/40 group-hover:text-brand-orange group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                  Admin Login
+                </a>
               </li>
             </ul>
           </div>

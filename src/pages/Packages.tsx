@@ -272,7 +272,7 @@ export default function Packages() {
         </motion.div>
 
         {/* 5. GENERAL SERVICE AGREEMENT / CALL ACTION */}
-        <div className="rounded-3xl bg-linear-to-br from-brand-blue to-[#0e2d56] text-white overflow-hidden shadow-xl max-w-4xl mx-auto p-8 sm:p-10 flex flex-col sm:flex-row items-center justify-between gap-6 border-b-4 border-brand-orange">
+        <div className="rounded-3xl bg-linear-to-br from-brand-blue to-brand-blue-dark text-white overflow-hidden shadow-xl max-w-4xl mx-auto p-8 sm:p-10 flex flex-col sm:flex-row items-center justify-between gap-6 border-b-4 border-brand-orange">
           <div className="space-y-1 text-center sm:text-left">
             <h4 className="text-white text-lg font-black font-sans leading-none">Need Corporate Dedicated Fiber?</h4>
             <p className="text-zinc-300 text-xs leading-relaxed max-w-md mt-2">

@@ -196,7 +196,7 @@ export default function Contact() {
   <meta property="og:url" content="https://instantnet.co.ke/contact" />
   <meta property="og:title" content="Contact Instant Net Ltd - Free Fiber Survey & Installation | Kenya's Unlimited ISP" />
   <meta property="og:description" content="Ready for unlimited symmetrical fiber internet? Call 0757-866-131, email admin@instantnet.co.ke, or submit our form for a free site survey. Same-day installation available. Serving Tala, Kangundo, Nairobi & nationwide." />
-  <meta property="og:image" content="https://instantnet.co.ke/assets/contact-og-image.jpg" />
+  <meta property="og:image" content="https://instantnet.co.ke/contact-og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Contact Instant Net Ltd - Free Fiber Internet Survey & Installation" />
@@ -209,14 +209,14 @@ export default function Contact() {
   <meta name="twitter:url" content="https://instantnet.co.ke/contact" />
   <meta name="twitter:title" content="Contact Instant Net Ltd - Free Fiber Survey | Kenya's Unlimited ISP" />
   <meta name="twitter:description" content="Get unlimited symmetrical fiber internet in Kenya. Free site survey, same-day installation. Call 0757-866-131 or email admin@instantnet.co.ke." />
-  <meta name="twitter:image" content="https://instantnet.co.ke/assets/contact-twitter-image.jpg" />
+  <meta name="twitter:image" content="https://instantnet.co.ke/contact-twitter-image.jpg" />
   <meta name="twitter:site" content="@instantnetke" />
   <meta name="twitter:creator" content="@instantnetke" />
 
   {/* Schema.org markup for Google+ */}
   <meta itemProp="name" content="Contact Instant Net Ltd - Unlimited Fiber Internet ISP Kenya" />
   <meta itemProp="description" content="Contact us for free fiber survey and same-day installation. Call 0757-866-131 or email admin@instantnet.co.ke. Unlimited symmetrical plans from KES 1,000/month." />
-  <meta itemProp="image" content="https://instantnet.co.ke/assets/contact-schema-image.jpg" />
+  <meta itemProp="image" content="https://instantnet.co.ke/contact-schema-image.jpg" />
 
   {/* Business contact specific meta */}
   <meta name="business:contact_data:country" content="Kenya" />
@@ -246,10 +246,10 @@ export default function Contact() {
   <meta name="mobile-web-app-capable" content="yes" />
 
   {/* Favicon & App Icons */}
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
-  <link rel="mask-icon" href="/assets/safari-pinned-tab.svg" color="#174A8B" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#174A8B" />
 
   {/* Preconnect for performance */}
   <link rel="preconnect" href="https://fonts.googleapis.com" />

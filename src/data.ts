@@ -158,7 +158,7 @@ export const testimonialsData: Testimonial[] = [
   {
     id: "test-1",
     name: "Dennis Omanga",
-    location: "Nairobi, Kilimani",
+    location: "Machaakos, Tala",
     rating: 5,
     comment: "Instant Net Ltd changed everything for my remote dev job. The 20 mbps plan is incredibly consistent, and their support is amazingly responsive if there's any power outage in the region.",
     packageUsed: "20 mbps Plan"
@@ -166,7 +166,7 @@ export const testimonialsData: Testimonial[] = [
   {
     id: "test-2",
     name: "Beatrice Wambui",
-    location: "Thika",
+    location: "Machaakos, kangundo",
     rating: 5,
     comment: "Perfect ISP for families! We stream movies on three screens simultaneously on the 15 mbps plan, and it doesn't stutter even once. Also, paying via M-Pesa is seamless.",
     packageUsed: "15 mbps Plan"
@@ -174,7 +174,7 @@ export const testimonialsData: Testimonial[] = [
   {
     id: "test-3",
     name: "Michael Kiptoo",
-    location: "Eldoret",
+    location: "Machaakos, Katine",
     rating: 5,
     comment: "I am a competitive online gamer, and ping is everything to me. Selected their 30 mbps package, and I average 15-20ms pings on local servers. Definitely recommended!",
     packageUsed: "30 mbps Plan"

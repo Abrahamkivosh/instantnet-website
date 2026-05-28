@@ -137,7 +137,7 @@ export default function About() {
         />
         <meta
           property="og:image"
-          content="https://instantnet.co.ke/assets/about-og-image.jpg"
+          content="https://instantnet.co.ke/about-og-image.jpg"
         />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
@@ -162,7 +162,7 @@ export default function About() {
         />
         <meta
           name="twitter:image"
-          content="https://instantnet.co.ke/assets/about-twitter-image.jpg"
+          content="https://instantnet.co.ke/about-twitter-image.jpg"
         />
         <meta name="twitter:site" content="@instantnetke" />
         <meta name="twitter:creator" content="@instantnetke" />
@@ -178,7 +178,7 @@ export default function About() {
         />
         <meta
           itemProp="image"
-          content="https://instantnet.co.ke/assets/about-schema-image.jpg"
+          content="https://instantnet.co.ke/about-schema-image.jpg"
         />
 
         {/* Business & Organization Schema (will be complemented by JSON-LD) */}
@@ -223,22 +223,22 @@ export default function About() {
           rel="icon"
           type="image/png"
           sizes="32x32"
-          href="/assets/favicon-32x32.png"
+          href="/favicon-32x32.png"
         />
         <link
           rel="icon"
           type="image/png"
           sizes="16x16"
-          href="/assets/favicon-16x16.png"
+          href="/favicon-16x16.png"
         />
         <link
           rel="apple-touch-icon"
           sizes="180x180"
-          href="/assets/apple-touch-icon.png"
+          href="/apple-touch-icon.png"
         />
         <link
           rel="mask-icon"
-          href="/assets/safari-pinned-tab.svg"
+          href="/safari-pinned-tab.svg"
           color="#174A8B"
         />
 

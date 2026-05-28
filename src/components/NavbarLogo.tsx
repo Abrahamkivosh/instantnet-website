@@ -12,7 +12,7 @@ export default function NavbarLogo({ className = "", showText = true }: LogoProp
       {/* Dynamic Vector Brand Icon closely matching user image upgraded with True Symmetrical Brand Colors */}
       <div className="relative flex items-center justify-center w-11 h-11 shrink-0">
         <img
-          src="/assets/logo.jpeg"
+          src="/logo.jpeg"
           alt="InstantNet Logo"
           className="w-full h-full object-cover rounded-full border-2 border-brand-orange"
         />

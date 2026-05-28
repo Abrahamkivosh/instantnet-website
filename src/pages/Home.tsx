@@ -125,7 +125,7 @@ export default function Home() {
         />
         <meta
           name="twitter:image"
-          content="https://instantnet.co.ke/assets/logo.jpeg"
+          content="https://instantnet.co.ke/logo.jpeg"
         />
         <meta name="twitter:site" content="@instantnetke" />
         <meta name="twitter:creator" content="@instantnetke" />
@@ -143,7 +143,7 @@ export default function Home() {
         />
         <meta
           itemProp="image"
-          content="https://instantnet.co.ke/assets/logo.jpeg"
+          content="https://instantnet.co.ke/logo.jpeg"
         />
 
         {/* Mobile & Viewport */}
@@ -170,22 +170,22 @@ export default function Home() {
           rel="icon"
           type="image/png"
           sizes="32x32"
-          href="/assets/favicon-32x32.png"
+          href="/favicon-32x32.png"
         />
         <link
           rel="icon"
           type="image/png"
           sizes="16x16"
-          href="/assets/favicon-16x16.png"
+          href="/favicon-16x16.png"
         />
         <link
           rel="apple-touch-icon"
           sizes="180x180"
-          href="/assets/apple-touch-icon.png"
+          href="/apple-touch-icon.png"
         />
         <link
           rel="mask-icon"
-          href="/assets/safari-pinned-tab.svg"
+          href="/safari-pinned-tab.svg"
           color="#174A8B"
         />
 
@@ -360,7 +360,7 @@ export default function Home() {
 
                   {/* Animated Speed Dial Circular display */}
                   <div className="relative flex flex-col items-center justify-center py-4  z-10">
-                    <div className="w-44 h-44 rounded-full border-4 border-white/10 flex flex-col items-center justify-center relative overflow-hidden bg-[#0e2d56]/60 shadow-inner">
+                    <div className="w-44 h-44 rounded-full border-4 border-white/10 flex flex-col items-center justify-center relative overflow-hidden bg-brand-blue-dark/60 shadow-inner">
                       {/* Glowing active center aura */}
                       <div className="absolute inset-0 bg-brand-orange/10 filter blur-md animate-pulse" />
 
@@ -646,7 +646,7 @@ export default function Home() {
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-brand-blue/5 rounded-full blur-3xl pointer-events-none" />
 
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-            <div className="p-8 sm:p-14 rounded-3xl bg-linear-to-br from-brand-blue to-[#0e2d56] text-white shadow-2xl border-b-4 border-brand-orange max-w-4xl mx-auto space-y-6">
+            <div className="p-8 sm:p-14 rounded-3xl bg-linear-to-br from-brand-blue to-brand-blue-dark text-white shadow-2xl border-b-4 border-brand-orange max-w-4xl mx-auto space-y-6">
               <div className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center mx-auto mb-2 text-white shadow-inner animate-bounce">
                 <Sparkles
                   className="w-6 h-6 text-brand-orange-light"

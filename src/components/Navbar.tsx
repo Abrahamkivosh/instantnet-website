@@ -91,10 +91,12 @@ export default function Navbar() {
             </a>
             
             <Link
-              to="/packages"
+               to="https://app.instantnet.co.ke/subscriber/login"
+                  target="_blank"
+                  rel="noopener noreferrer"
               className="inline-flex items-center justify-center px-6 py-2.5 text-xs font-black uppercase tracking-widest text-white bg-brand-orange rounded-lg hover:bg-brand-orange/90 shadow-md hover:shadow-[#E3702D]/20 hover:-translate-y-0.5 transition-all"
             >
-              Get Connected
+              Customer Portal
             </Link>
           </div>
 
@@ -135,8 +137,8 @@ export default function Navbar() {
                     to={link.path}
                     className={`block px-4 py-3 rounded-lg text-xs font-bold tracking-widest uppercase transition-all ${
                       isActive
-                        ? "text-brand-orange bg-[#0e2d56] border-l-4 border-brand-orange pl-3"
-                        : "text-zinc-100 hover:text-brand-orange hover:bg-[#0e2d56]/40 pl-4"
+                        ? "text-brand-orange bg-brand-blue-dark border-l-4 border-brand-orange pl-3"
+                        : "text-zinc-100 hover:text-brand-orange hover:bg-brand-blue-dark/40 pl-4"
                     }`}
                   >
                     {link.name}
@@ -154,10 +156,12 @@ export default function Navbar() {
                 </a>
                 
                 <Link
-                  to="/packages"
-                  className="block text-center w-full px-4 py-3 text-xs font-black uppercase tracking-widest text-white bg-brand-orange rounded-lg shadow-lg hover:bg-brand-orange/90 transition-all text-center"
+                  to="http://app.instantnet.co.ke/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block text-center w-full px-4 py-3 text-xs font-black uppercase tracking-widest text-white bg-brand-orange rounded-lg shadow-lg hover:bg-brand-orange/90 transition-all "
                 >
-                  Get Connected
+                  Customer Portal
                 </Link>
               </div>
             </div>
